@@ -1,0 +1,20 @@
+name: bug_to_user_story_v1
+description: >-
+  Prompt inicial (baixa qualidade) puxado do LangSmith Prompt Hub
+  (leonanluppi/bug_to_user_story_v1). Serve como ponto de partida ilustrativo
+  para a refatoração feita na v2 — não deve ser editado.
+metadata:
+  source_repo: leonanluppi/bug_to_user_story_v1
+  techniques: []
+  version: 1
+input_variables:
+  - bug_report
+messages:
+  - role: system
+    content: |
+      Você transforma bugs em user stories.
+  - role: user
+    content: |
+      Bug: {bug_report}
+
+      Escreva uma user story.
